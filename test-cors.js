@@ -1,7 +1,7 @@
 // Test CORS functionality
 import fetch from 'node-fetch'
 
-const API_BASE_URL = 'http://localhost:3001'
+const API_BASE_URL = 'https://back-wbwb.onrender.com'
 
 async function testCORS() {
   console.log('🧪 Testing CORS functionality...')
